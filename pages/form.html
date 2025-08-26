@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>حجز موعد</title>
+    <link rel="stylesheet" href="../css/form.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h2>نموذج الحجز</h2>
+    <form id="bookingForm">
+
+        <p id="teacherName">المعلم: غير محدد</p>
+        <p id="schoolLevel">المرحلة: غير محددة</p>
+
+        <label for="studentName">اسم الطالب:</label>
+        <input type="text" id="studentName" required>
+
+        <label for="studentGrade">الصف الدراسي:</label>
+        <input type="text" id="studentGrade" required>
+
+        <label for="phoneNumber">رقم الهاتف:</label>
+        <input type="tel" id="phoneNumber" required>
+
+        <label for="fatherPhone">رقم ولي الأمر:</label>
+        <input type="tel" id="fatherPhone" required>
+
+        <button type="submit">إرسال الحجز</button>
+    </form>
+
+    <!-- Firebase App (the core SDK) -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <!-- Firestore -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+    <script src="../js/form.js"></script>
+
+</body>
+
+</html>
